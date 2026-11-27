@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Aryan Kumar Mishra
+# Aryan Kumar
 
 ### AI/ML Developer | Generative AI Enthusiast
 
